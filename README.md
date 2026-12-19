@@ -1,39 +1,61 @@
-# Ahmedabad Digital Twin
+# Ahmedabad Digital Twin · AMDAVAD·TWIN
 
-A comprehensive digital twin of **Ahmedabad** for urban visualization, simulation, geospatial analysis, and smart city research.
+**An interactive 3D twin of the Ahmedabad metro region that runs in a single HTML file. No install, no build, no server.**
 
-## Overview
+▶ **[Open the live twin](https://parthdevariya.github.io/Ahmedabad_Digital-Twin/)**
 
-This repository provides a digital twin of Ahmedabad, integrating geospatial data, 3D city models, and simulation capabilities to support research, planning, and real-world applications.
+![three.js](https://img.shields.io/badge/three.js-r128-black)
+![single file](https://img.shields.io/badge/single%20file-HTML-orange)
+![license](https://img.shields.io/badge/license-CC0-green)
 
-The project was initially developed and initiated by **Parth Devariya** and has since grown through contributions from many developers and community members.
+Thirty real districts, from the Old City and Kalupur to SG Highway, Shela and the GIDC belts. Each has its own traffic, air quality, power-grid load and an analyst note. You can orbit, zoom, scrub the time of day and watch the city react.
 
-## Use Cases
+## What you can do
 
-* 🏙️ **Smart City Planning** – Visualize and evaluate urban development projects before implementation.
-* 🚦 **Traffic Simulation** – Analyze traffic flow, congestion patterns, and road network performance.
-* 🌳 **Environmental Analysis** – Study air quality, heat islands, green cover, and climate impacts.
-* 🚨 **Emergency Response Planning** – Simulate disaster scenarios, evacuation routes, and resource deployment.
-* 🏗️ **Infrastructure Management** – Monitor and plan utilities, transportation networks, and public assets.
-* 📡 **IoT Integration** – Connect real-time sensor data for monitoring and operational insights.
-* 🛰️ **Geospatial Analysis** – Perform GIS-based spatial analysis using satellite imagery and city datasets.
-* 🤖 **AI & Machine Learning Research** – Develop and evaluate AI models using realistic urban environments.
-* 🚗 **Autonomous Vehicle Testing** – Validate perception, navigation, and planning algorithms in a virtual city.
-* 🎮 **Simulation & Visualization** – Create immersive 3D experiences for education, demonstrations, and research.
-* 📚 **Academic Research** – Support universities and research organizations working on urban computing and digital twins.
-* 🏢 **Government & Civic Applications** – Assist policymakers and municipal agencies with data-driven decision making.
+- **Fly the city.** Orbit, pan with glide, and zoom across a stylised-realistic metro region with the river, metro lines, major and minor streets.
+- **Watch live traffic.** Animated cars, auto rickshaws, scooters, bikes and trucks, each type styled from the *Vehicle Garage*.
+- **Switch data layers.** Traffic, air quality, grid-load heat, metro lines, minor streets and district labels.
+- **Scrub the clock.** A time slider moves the day from dawn to night. Lighting, traffic and pulse indicators follow it.
+- **See the weather.** Fog, haze, rain and monsoon conditions change the atmosphere and visibility, synced to live Ahmedabad weather when an API backend is available.
+- **Inspect any district.** Click a zone for population, traffic index, AQI, grid load, service coverage and a short planning note (for example "EW metro terminus; park-and-ride demand exceeds capacity").
+- **Check the City Pulse.** Region-wide KPIs (AQI, traffic, grid, vehicles on road) plus a live ticker.
+- **Ask the ops assistant** questions such as *"Which district needs attention right now and why?"* or *"Compare air quality: industrial east vs residential west."*
 
-## Features
+> The 3D twin, simulation, layers and inspector run entirely in the browser. The ops assistant and live-weather sync call an LLM API and only work where that API is reachable. Without it, the twin falls back to estimated weather.
 
-* High-quality digital representation of Ahmedabad
-* 3D visualization and interactive exploration
-* GIS and geospatial data integration
-* Extensible architecture for simulations
-* Support for AI, robotics, and smart city applications
-* Community-driven development
+## Districts modelled
+
+Old City · Bhadra, Kalupur · Saraspur, Bapunagar, Nikol, Vastral, Odhav GIDC, Naroda GIDC, Kathwada, Hansol · SVPI Airport, Maninagar, Ramol · Hathijan, Vatva GIDC, Narol, Motera · Sabarmati, Chandkheda, Zundal · Adalaj, Ranip, Gota, SG Highway · Thaltej, Bodakdev, Vastrapur, Navrangpura · CG Road, Ashram Road, Paldi · Vasna, Vejalpur, Juhapura, Sarkhej, Bopal · South Bopal, Shela · Ghuma and Sanand GIDC.
+
+District figures are illustrative indicators for simulation and demonstration. They are not official statistics.
+
+## Run it locally
+
+```bash
+git clone https://github.com/parthdevariya/Ahmedabad_Digital-Twin
+open Ahmedabad_Digital-Twin/ahmedabad-digital-twin.html   # or double-click it
+```
+
+That's it. Everything is in one file: three.js from a CDN, and the rest is plain HTML, CSS and JavaScript.
+
+## Where this could go
+
+- 🏙️ Smart-city planning: test a new metro station, flyover or BRTS change before building it
+- 🚦 Traffic: congestion, event surges (Motera match days) and signal priority
+- 🌳 Environment: AQI gradients, heat islands and green cover
+- 🚨 Emergency response: evacuation routes and resource placement
+- 🛰️ GIS: real road networks (OpenStreetMap), building footprints and satellite layers
+- 📡 IoT: live feeds from traffic, air-quality and grid sensors
+- 🤖 AI research: a realistic Indian city sandbox for simulation, agents and autonomous-vehicle testing
 
 ## Contributing
 
-Contributions are welcome! Whether you're improving datasets, fixing issues, adding new simulations, or enhancing visualization, your help is appreciated.
+Ideas, issues and pull requests are welcome, especially real open data (OSM roads, ward boundaries, CPCB air-quality stations), performance work, and new simulation layers.
 
-Together, we aim to build an open and extensible digital twin platform for Ahmedabad that benefits researchers, developers, students, and public institutions.
+## License
+
+[CC0 1.0](LICENSE). Use it for anything.
+
+---
+
+Created by [Parth Devariya](https://parthdevariya.com).
